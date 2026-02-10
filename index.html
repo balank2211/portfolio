@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Balan K | Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Dot Background */
+body{
+    background-color:#0e0e0e;
+
+    background-image:
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0);
+
+    background-size:25px 25px;
+
+    color:#fff;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:rgba(0,0,0,0.6);
+}
+
+header h1{
+    font-size:3.5rem;
+    color:#ffd700;
+}
+
+header p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#ddd;
+}
+
+/* Button */
+.btn{
+    margin-top:25px;
+    padding:12px 30px;
+    border:2px solid gold;
+    color:gold;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:gold;
+    color:black;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#111;
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:gold;
+    margin:0 20px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* Sections */
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:100px 20px;
+    text-align:center;
+}
+
+/* Headings */
+section h2{
+    font-size:2.4rem;
+    color:gold;
+    margin-bottom:40px;
+}
+
+section h2::after{
+    content:'';
+    width:70px;
+    height:3px;
+    background:red;
+    display:block;
+    margin:12px auto;
+}
+
+/* About */
+#about p{
+    max-width:750px;
+    margin:auto;
+    font-size:1.1rem;
+    color:#ccc;
+}
+
+/* Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:15px;
+    border:1px solid gold;
+    backdrop-filter:blur(5px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(255,215,0,0.4);
+}
+
+.card h3{
+    color:gold;
+    margin-bottom:10px;
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skills span{
+    background:rgba(255,215,0,0.15);
+    border:1px solid gold;
+    padding:10px 22px;
+    border-radius:25px;
+    color:gold;
+    font-weight:600;
+}
+
+/* Contact */
+.contact-box{
+    background:rgba(255,255,255,0.05);
+    padding:40px;
+    max-width:500px;
+    margin:auto;
+    border-radius:15px;
+    border:1px solid gold;
+}
+
+.contact-box p{
+    margin:15px 0;
+}
+
+.contact-box a{
+    color:gold;
+    text-decoration:none;
+}
+
+.contact-box a:hover{
+    text-decoration:underline;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    text-align:center;
+    padding:25px;
+    border-top:1px solid gold;
+}
+
+footer p{
+    color:gold;
+}
+
+/* Responsive */
+@media(max-width:700px){
+
+    header h1{
+        font-size:2.5rem;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero -->
+<header id="home">
+    <h1>Balan K</h1>
+    <p>B.E. Mechatronics Engineering</p>
+    <p>Automation • Robotics • Embedded Systems</p>
+
+    <a href="#contact" class="btn">Contact Me</a>
+</header>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a passionate Mechatronics Engineering student focused on automation,
+        robotics, embedded systems, and mechanical design. I enjoy solving
+        real-world problems using technology.
+    </p>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>B.E. Mechatronics Engineering</h3>
+            <p>Kumaraguru College of Technology</p>
+            <p>2027</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills">
+        <span>Product Development</span>
+        <span>Marketing</span>
+        <span>Automation</span>
+        <span>Robotics</span>
+        <span>Embedded Systems</span>
+        <span>Mechanical Design</span>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-box">
+        <p>Email: balank2211@gmail.com</p>
+        <p>Phone: 9787698494</p>
+        <p>Location: Coimbatore, India</p>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/balan-k-4129052b8" target="_blank">
+                View Profile
+            </a>
+        </p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Balan K | Portfolio</p>
+</footer>
+
+</body>
+</html>
